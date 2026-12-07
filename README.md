@@ -1,6 +1,6 @@
 # Zy's Hacker QWERTZ
 
-Ein deutsches Tastaturlayout (de-DE) für Windows, erstellt mit dem Microsoft Keyboard Layout Creator (MSKLC).
+Tastaturlayout (de-DE) für Windows, Mit Mathe/Griechisch und was man so an und ab mal braucht. ;)
 
 ![Belegung](docs/Belegung.png)
 
