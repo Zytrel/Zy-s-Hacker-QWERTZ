@@ -1,6 +1,6 @@
 # Zy's Hacker QWERTZ
 
-Tastaturlayout (de-DE) für Windows, Mit Mathe/Griechisch und was man so an und ab mal braucht. ;)
+Tastaturlayout (de-DE) für Windows, Mit Mathe/Griechisch und was man so an und ab mal braucht. ;)  
 Caps-Lock wird endlich mal sinnvoll, und toggled nur die Zahlenreihe.
 
 ![Belegung](docs/Belegung.png)
