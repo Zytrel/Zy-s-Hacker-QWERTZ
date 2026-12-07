@@ -34,7 +34,3 @@ python3 tools/make_layout_overview.py "layout/Zy's Hacker QWERTZ.klc" docs/Beleg
 ```
 
 Das Skript schreibt ein SVG. Die PNG-Datei wird daraus separat gerendert.
-
-## Hinweis
-
-Die `.klc` muss unverändert als UTF-16 mit CRLF bleiben (siehe `.gitattributes`).
