@@ -1,0 +1,4 @@
+*.klc -text
+*.png binary
+*.dll binary
+*.msi binary

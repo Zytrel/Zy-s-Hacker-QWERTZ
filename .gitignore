@@ -1,0 +1,4 @@
+*.klc.bak
+backup_original.klc
+*.dll
+*.msi
