@@ -26,8 +26,6 @@ Die Übersicht gibt es auch als [SVG](docs/Belegung.svg).
 2. `layout/Zy's Hacker QWERTZ.klc` über *File → Load Source File* öffnen.
 3. *Project → Build DLL and Setup Package* wählen und das erzeugte `setup.exe` ausführen.
 
-Die kompilierten DLLs und MSIs sind nicht im Repository enthalten.
-
 ## Übersicht neu erzeugen
 
 ```
